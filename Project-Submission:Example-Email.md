@@ -8,6 +8,7 @@ I am excited to submit my project for the **AI4Legislation 2025** competition. B
 ### **Project Details**  
 - **Project Name:** LegisAI  
 - **Category:** Bill Analysis  
+- **Team Name:** Bob's Dream Team
 - **Team Members:** Bob (Individual Submission)  
 - **GitHub Repository:** [https://github.com/Bob/LegisAI](https://github.com/Bob/LegisAI)  
 - **Commit Hash for Submission:** `abc123xyz456`  
