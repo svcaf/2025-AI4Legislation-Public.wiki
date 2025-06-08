@@ -4,6 +4,8 @@ Welcome to the 2025-AI4Legislation-Public wiki!
 
 # Programming Resources
 
+[[Legislative Data API Resource Report 2025]]
+
 ### BillTrack50 API
 Karen Suhaka (founder of BillTrack50) has generally offered all competitors access to the BillTrack50 APIs for the duration of AI4Legislation (expires August 1, 2025). BillTrack50 offers bill and legislative tracking, including identifying similar legislative documents in different states. More information on BillTrack50 can be found on [the BillTrack50 website](https://www.billtrack50.com/info/).
 
