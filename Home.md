@@ -18,7 +18,7 @@ LegiScan offers two free versions of their legislative data services, from bill 
 
 ### Digital Democracy
  
-Digital Democracy, a CalMatters project, is an AI-powered platform enhancing transparency in California’s state government. Launched in 2024, it provides free access to a comprehensive, searchable database of legislative information, including every word spoken in public hearings, campaign donations, bills introduced, and votes cast. Designed for citizens and journalists, it tracks the activities of California’s 120 legislators, offering detailed profiles, voting histories, and financial data. Built with Cal Poly and 10up, and funded by the Knight Foundation and Arnold Ventures, Digital Democracy fosters civic engagement and accountability, empowering users to understand and influence state policy.[](https://calmatters.digitaldemocracy.org/about-digital-democracy)
+Digital Democracy, a CalMatters project, is an AI-powered platform enhancing transparency in California’s state government. Launched in 2024, it provides free access to a comprehensive, searchable database of legislative information, including every word spoken in public hearings, campaign donations, bills introduced, and votes cast. Designed for citizens and journalists, it tracks the activities of California’s 120 legislators, offering detailed profiles, voting histories, and financial data. Built with Cal Poly and 10up, and funded by the Knight Foundation and Arnold Ventures, Digital Democracy fosters civic engagement and accountability, empowering users to understand and influence state policy.[link](https://calmatters.digitaldemocracy.org/about-digital-democracy)
 
 ### data.gov
 
