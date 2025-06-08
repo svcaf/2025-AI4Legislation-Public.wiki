@@ -15,6 +15,10 @@ Karen has also offered her mentorship to competitors, and encourages you to reac
 ### LegiScan Public API
 LegiScan offers two free versions of their legislative data services, from bill monitoring to legal text JSONs. Learn more about registering and generating an API key on [the LegiScan website](https://legiscan.com/).
 
+### data.gov
+
+Data.gov is the U.S. government's open data platform, providing free access to a vast collection of federal, state, and local government datasets. Launched in 2009, it promotes transparency, innovation, and public engagement by making government data available in machine-readable formats. The platform hosts over 300,000 datasets covering topics like agriculture, health, education, and climate. Users, including researchers, developers, and citizens, can explore, download, and utilize data to create applications, conduct analyses, or inform decision-making. Data.gov also offers tools, APIs, and resources to encourage collaboration and foster data-driven solutions for societal challenges.
+
 # Other Resources
 
 ### Join our Competition Discord!
