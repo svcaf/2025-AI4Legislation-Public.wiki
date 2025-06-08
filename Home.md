@@ -18,7 +18,7 @@ LegiScan offers two free versions of their legislative data services, from bill 
 # Other Resources
 
 ### Join our Competition Discord!
-All updates will be announced in our Discord server: https://discord.gg/HQ6gFFGtmS. This link will never expire, so feel free to share it with your teammates or friends who may be interested in participating.
+All updates will be announced in our Discord server: https://discord.gg/wXwFDWTdqc . This link will never expire, so feel free to share it with your teammates or friends who may be interested in participating.
 
 ### FAQ
 The FAQ is available at the repo's [Discussions section](https://github.com/svcaf/2025-AI4Legislation-Public/discussions). Please ask additional questions in a new comment on the FAQ Discussion thread or in the #questions channel in the Discord server.
