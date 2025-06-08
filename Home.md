@@ -15,6 +15,11 @@ Karen has also offered her mentorship to competitors, and encourages you to reac
 ### LegiScan Public API
 LegiScan offers two free versions of their legislative data services, from bill monitoring to legal text JSONs. Learn more about registering and generating an API key on [the LegiScan website](https://legiscan.com/).
 
+
+### Digital Democracy
+ 
+Digital Democracy, a CalMatters project, is an AI-powered platform enhancing transparency in California’s state government. Launched in 2024, it provides free access to a comprehensive, searchable database of legislative information, including every word spoken in public hearings, campaign donations, bills introduced, and votes cast. Designed for citizens and journalists, it tracks the activities of California’s 120 legislators, offering detailed profiles, voting histories, and financial data. Built with Cal Poly and 10up, and funded by the Knight Foundation and Arnold Ventures, Digital Democracy fosters civic engagement and accountability, empowering users to understand and influence state policy.[](https://calmatters.digitaldemocracy.org/about-digital-democracy)
+
 ### data.gov
 
 Data.gov is the U.S. government's open data platform, providing free access to a vast collection of federal, state, and local government datasets. Launched in 2009, it promotes transparency, innovation, and public engagement by making government data available in machine-readable formats. The platform hosts over 300,000 datasets covering topics like agriculture, health, education, and climate. Users, including researchers, developers, and citizens, can explore, download, and utilize data to create applications, conduct analyses, or inform decision-making. Data.gov also offers tools, APIs, and resources to encourage collaboration and foster data-driven solutions for societal challenges.
