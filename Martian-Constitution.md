@@ -1,4 +1,4 @@
-# **Designing Next-Generation Constitutions: Leveraging Artificial Intelligence and First-Principle Thinking for Terrestrial and Extraterrestrial Governance**
+**Designing Next-Generation Constitutions: Leveraging Artificial Intelligence and First-Principle Thinking for Terrestrial and Extraterrestrial Governance**
 
 **Preamble: Charting New Constitutional Frontiers with AI and First Principles**
 
