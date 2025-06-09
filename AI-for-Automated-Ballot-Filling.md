@@ -1,4 +1,4 @@
-# **Artificial Intelligence and the Automated Ballot: Navigating Assistance, Autonomy, and the Future of Democratic Choice**
+**Artificial Intelligence and the Automated Ballot: Navigating Assistance, Autonomy, and the Future of Democratic Choice**
 
 ## **1\. Introduction: The Voter's Dilemma and the Allure of AI Assistance**
 
