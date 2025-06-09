@@ -2,7 +2,11 @@ Welcome to the 2025-AI4Legislation-Public wiki!
 
 [[Project Submission:Example Email]] An example email about how to submit your project
 
-# Programming Resources
+## Project Ideas
+
+[[California Law Audit]]
+
+## Programming Resources
 
 [[Legislative Data API Resource Report 2025]]
 
@@ -48,7 +52,7 @@ Okay, here is a markdown table summarizing the API resources, designed to help d
 | **Data.gov** | Various Gov Data | Federal, State, Local [41] | Varies | Varies (CKAN API for catalog [42]) | Mostly Free | Portal to discover government datasets (incl. Congress.gov, Open NY).[15, 41, 42] Not a specific legislative API itself. |
 
 
-# Other Resources
+## Other Resources
 
 ### Join our Competition Discord!
 All updates will be announced in our Discord server: https://discord.gg/wXwFDWTdqc . This link will never expire, so feel free to share it with your teammates or friends who may be interested in participating.
@@ -73,7 +77,3 @@ An example project submission email can be found at the corresponding [Github Wi
 ### Want to Support AI4Legislation or SVCAF?
 * Volunteers: The AI4Legislation Project Team is currently fielding applications for volunteers. For more information, refer to our [Call for Volunteers page](https://www.svcaf.org/2025/02/call-for-volunteers-for-ai4legislation-using-ai-to-enhance-civic-awareness-and-action/). If you interested, please reach out to info@svcaf.org.
 * Donations: SVCAF accepts donations year-round [here](https://www.svcaf.org/donations/). To donate directly to the competition, please clearly memo on your check or online transfer method that the funds shall be allocated toward AI4Legislation. Donations will be contribute primarily to the total prize pool and project's logistics.
-
-## Project Ideas
-
-[[California Law Audit]]
