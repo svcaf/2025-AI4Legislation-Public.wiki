@@ -1,4 +1,4 @@
-# **AI-Driven Voter Mimicry: Feasibility, Existing Initiatives, and Implications for Citizen Representation**
+**AI-Driven Voter Mimicry: Feasibility, Existing Initiatives, and Implications for Citizen Representation**
 
 ## **I. Introduction: The Vision of AI Voter Mimicry and Citizen Representation**
 
