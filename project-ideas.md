@@ -2,7 +2,7 @@
 
 | **Project Idea**               | **Description**                                                                 | **Potential Impact**                                                                 |
 |-------------------------------|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
-| Law Evaluation System/[[California Law Audit]]         | AI ranks laws based on effectiveness, public support, and constitutional alignment. | Identifies outdated or ineffective laws for revision.                                |
+| [[California Law Audit]]      | AI ranks laws based on effectiveness, public support, and constitutional alignment. | Identifies outdated or ineffective laws for revision.                                |
 | Voter Digital Twins           | AI models simulate voter preferences to predict policy outcomes.                | Enhances understanding of public sentiment; privacy concerns must be addressed.      |
 | [[Martian Constitution]]          | AI designs a constitution for a Martian colony using first-principles thinking. | Explores innovative governance models for new societies.                             |
 | [[AI for Automated Ballot Filling]]           | AI helps voters complete ballots based on their preferences.                    | Increases voter participation with safeguards for transparency.                      |
