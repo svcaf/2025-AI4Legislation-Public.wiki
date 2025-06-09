@@ -7,7 +7,7 @@
 |-------------------------------|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | Law Evaluation System         | AI ranks laws based on effectiveness, public support, and constitutional alignment. | Identifies outdated or ineffective laws for revision.                                |
 | Voter Digital Twins           | AI models simulate voter preferences to predict policy outcomes.                | Enhances understanding of public sentiment; privacy concerns must be addressed.      |
-| Martian Constitution          | AI designs a constitution for a Martian colony using first-principles thinking. | Explores innovative governance models for new societies.                             |
+| [[Martian Constitution]]          | AI designs a constitution for a Martian colony using first-principles thinking. | Explores innovative governance models for new societies.                             |
 | AI Ballot Assistant           | AI helps voters complete ballots based on their preferences.                    | Increases voter participation with safeguards for transparency.                      |
 | Legislative Drafting Aid      | AI assists legislators in drafting bills, ensuring consistency and identifying issues. | Speeds up law creation while maintaining quality (Harvard AI in Legislation).        |
 | Impact Prediction Tool        | AI forecasts societal, economic, and environmental impacts of proposed laws.    | Enables proactive policy adjustments (Deloitte AI for Legislation).                 |
