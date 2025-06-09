@@ -6,6 +6,8 @@ Welcome to the 2025-AI4Legislation-Public wiki!
 
 [[California Law Audit]]
 
+[[AI for Automated Ballot Filling]]
+
 ## Programming Resources
 
 [[Legislative Data API Resource Report 2025]]
