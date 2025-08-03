@@ -1,6 +1,10 @@
 List of 4 projects received
 * https://github.com/svcaf/2025-AI4Legislation-Public/blob/main/submissions/project-list.md
 
+Deadlines
+* If you’re willing to serve as a judge, please let us know by August 16th.  
+* Scoring Deadline: The deadline to submit your review comments is set to be Sept 6th.
+
 # Scoring Guidelines for Judges (1–5 Scale)
 
 Each category should be scored using the following scale:
