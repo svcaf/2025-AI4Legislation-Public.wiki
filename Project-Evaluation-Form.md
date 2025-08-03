@@ -1,3 +1,6 @@
+List of 4 projects received
+* https://github.com/svcaf/2025-AI4Legislation-Public/blob/main/submissions/project-list.md
+
 # Scoring Guidelines for Judges (1–5 Scale)
 
 Each category should be scored using the following scale:
